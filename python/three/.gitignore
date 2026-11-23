@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+outputs/*.pkl
+outputs/*.db
+outputs/report_summary.json
+outputs/figures/*.png
+
+docs/lab3_report.pdf
+
+.idea/
+.vscode/
